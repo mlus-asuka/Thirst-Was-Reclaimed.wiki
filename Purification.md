@@ -1,5 +1,5 @@
 ### Campfires and Furnaces
-After harvesting water, to avoid [sickness](https://github.com/ghen-git/Thirst-Mod/wiki/Water-Purity#purity-related-effects), a player can purify water, in any vessel, both on a campfire or in a furnace. If boiled on a campfire, water will get a +1 purification level. Doing so at higher temperatures, in a furnace, will instead purify it by 2 levels.
+After harvesting water, to avoid [sickness](https://github.com/mlus-asuka/Thirst-Was-Reclaimed/wiki/Water-Purity#purity-related-effects), a player can purify water, in any vessel, both on a campfire or in a furnace. If boiled on a campfire, water will get a +1 purification level. Doing so at higher temperatures, in a furnace, will instead purify it by 2 levels.
 
 Using a bucket is the most efficient way of purifying water, as it holds the equivalent of 3 bottles. However, since a player can't drink directly from a bucket, the water will need to be dumped in a cauldron and picked back up with bottles.
 

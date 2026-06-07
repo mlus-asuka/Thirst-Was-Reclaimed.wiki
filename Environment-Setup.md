@@ -22,7 +22,7 @@ dependencies {
 }
 ```
 
-The first number there is CurseForge's mod id, and you need to change `file-id` to the number at the end of the url `https://www.curseforge.com/minecraft/mc-mods/thirst-was-taken/files/...`, which corresponds to CurseForge's page of the file you want to use.
+The first number there is CurseForge's mod id, and you need to change `file-id` to the number at the end of the url `https://www.curseforge.com/minecraft/mc-mods/thirst-was-reclaimed/files/...`, which corresponds to CurseForge's page of the file you want to use.
 
 ### Making the changes show up
 You will need to re-generate your preferred IDE's runs, so for example run `gradlew genIntellijRuns` if you're using IntelliJ IDEA.
